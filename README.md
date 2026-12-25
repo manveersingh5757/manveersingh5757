@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Manveer Singh 👋
 
-<!--
-**manveersingh5757/manveersingh5757** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Programming graduate | Building logistics technology
 
-Here are some ideas to get you started:
+🎓 Sheridan College — Computer Programming, 2021
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Brampton, Ontario, Canada
+
+## About me
+I combine four years of transportation industry experience with software development to solve real-world problems.
+
+## Featured projects
+- [PullAhead](https://github.com/manveersingh5757/PullAhead) — GPS-powered truck rest-area discovery and navigation assistant, currently in development.
+- [MusicBridge](https://github.com/manveersingh5757/MusicBridge) — Spotify API integration proof of concept.
+
+## Technical skills
+JavaScript · Node.js · REST APIs · Java · SQL · Git
+
+## Connect with me
+[LinkedIn](https://www.linkedin.com/in/manveerbehniwal/)
